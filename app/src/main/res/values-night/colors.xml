@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Widget Colors (Dark Mode) -->
+    <color name="widget_bg">#FF1A1A1A</color>
+    <color name="widget_text_primary">#FFFFFFFF</color>
+    <color name="widget_text_secondary">#FFB3B3B3</color>
+    <color name="widget_accent">#FF4CAF50</color>
+    <color name="widget_progress_bg">#FF333333</color>
+    <color name="usage_red">#FFF44336</color>
+</resources>
